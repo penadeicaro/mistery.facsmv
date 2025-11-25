@@ -1,0 +1,123 @@
+[
+  {
+    "id": "velho_teatro",
+    "name": "Velho Teatro",
+    "tags": ["indoor", "velho", "entretenimento"],
+    "min_suspects": 4,
+    "max_suspects": 6,
+    "allowed_archetypes": [
+      "ator_veterano",
+      "diretor",
+      "novato",
+      "cenografo",
+      "costureira",
+      "dublador",
+      "empresario_teatro",
+      "tecnico_som",
+      "maquiador"
+    ],
+    "allowed_methods": [
+      "veneno",
+      "faca",
+      "queda",
+      "cenario_truque"
+    ]
+  },
+  {
+    "id": "fazenda_rural",
+    "name": "Fazenda Rural",
+    "tags": ["rural", "campo", "isolado"],
+    "min_suspects": 4,
+    "max_suspects": 6,
+    "allowed_archetypes": [
+      "fazendeiro",
+      "vaqueiro",
+      "agronomo",
+      "vizinho",
+      "filho_fazendeiro",
+      "veterinario",
+      "capataz",
+      "cozinheira_rural",
+      "despejado"
+    ],
+    "allowed_methods": [
+      "veneno",
+      "faca",
+      "espingarda",
+      "afogamento_lago",
+      "mordida_animais"
+    ]
+  },
+  {
+    "id": "festival_musical",
+    "name": "Festival Musical",
+    "tags": ["externo", "festival", "multidao"],
+    "min_suspects": 4,
+    "max_suspects": 8,
+    "allowed_archetypes": [
+      "artista_principal",
+      "guitarrista",
+      "tecnico_som",
+      "produtor_festival",
+      "seguranca_festival",
+      "fa_obsessivo",
+      "reporter",
+      "chef_food_truck",
+      "patrocinador"
+    ],
+    "allowed_methods": [
+      "eletricidade",
+      "overdose_droga",
+      "facada_no_escuro",
+      "estrutura_colapso"
+    ]
+  },
+  {
+    "id": "laboratorio_pesquisa",
+    "name": "Laboratório de Pesquisa",
+    "tags": ["indoor", "cientifico", "sigiloso"],
+    "min_suspects": 3,
+    "max_suspects": 5,
+    "allowed_archetypes": [
+      "cientista_senior",
+      "assistente_laboratorio",
+      "diretor_laboratorio",
+      "empresario_investidor",
+      "tecnico_de_manutencao",
+      "estagiario",
+      "inspetor_governamental",
+      "concorrente_infiltrado"
+    ],
+    "allowed_methods": [
+      "contaminacao",
+      "explosao_quimica",
+      "envenenamento_gas",
+      "queda",
+      "acidente_maquina"
+    ]
+  },
+  {
+    "id": "club_de_gastronomia",
+    "name": "Clube de Gastronomia",
+    "tags": ["indoor", "luxo", "culinaria"],
+    "min_suspects": 5,
+    "max_suspects": 7,
+    "allowed_archetypes": [
+      "chef_renomado",
+      "somelier",
+      "influencer_gourmet",
+      "membro_secreto",
+      "empresario_alimenticio",
+      "critico_gastronomico",
+      "aprendiz_cozinha",
+      "fornecedor_illegal",
+      "gourmet_misterioso"
+    ],
+    "allowed_methods": [
+      "veneno_gourmet",
+      "faca_chef",
+      "incendio_cozinha",
+      "alergia_induzida"
+    ]
+  }
+]

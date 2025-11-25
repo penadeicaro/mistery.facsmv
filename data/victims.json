@@ -1,0 +1,74 @@
+[
+  {
+    "id": "elisa_azevedo",
+    "name": "Elisa Azevedo",
+    "description": "Magnata do agronegócio",
+    "tags": ["rico", "familia", "fazenda"]
+  },
+  {
+    "id": "paulo_montenegro",
+    "name": "Dr. Paulo Montenegro",
+    "description": "Cientista ganhador do Prêmio Nobel",
+    "tags": ["famoso", "cientista", "laboratorio"]
+  },
+  {
+    "id": "roberta_campos",
+    "name": "Roberta Campos",
+    "description": "Cantora de pop rock",
+    "tags": ["famoso", "artista", "festival"]
+  },
+  {
+    "id": "mariano_costa",
+    "name": "Sr. Mariano Costa",
+    "description": "Proprietário de teatro histórico",
+    "tags": ["rico", "teatro", "negocio"]
+  },
+  {
+    "id": "laurent_dubois",
+    "name": "Chef Laurent Dubois",
+    "description": "Chef francês renomado",
+    "tags": ["famoso", "chef", "gastronomia"]
+  },
+  {
+    "id": "ingrid_becker",
+    "name": "Ingrid Becker",
+    "description": "Investidora de capital de risco",
+    "tags": ["investidor", "rico"]
+  },
+  {
+    "id": "carlos_nunes",
+    "name": "Carlos Nunes",
+    "description": "Fazendeiro tradicional",
+    "tags": ["fazenda", "familia", "rico"]
+  },
+  {
+    "id": "luisa_tavares",
+    "name": "Luisa Tavares",
+    "description": "Cientista jovem talentosa",
+    "tags": ["cientista"]
+  },
+  {
+    "id": "filipe_reis",
+    "name": "Filipe Reis",
+    "description": "Sommelier de renome",
+    "tags": ["gastronomia", "famoso"]
+  },
+  {
+    "id": "eduardo_vieira",
+    "name": "Eduardo Vieira",
+    "description": "Ator celebridade do teatro",
+    "tags": ["teatro", "artista", "famoso"]
+  },
+  {
+    "id": "sofia_andrade",
+    "name": "Sofia Andrade",
+    "description": "Proprietária de resort litorâneo",
+    "tags": ["rico", "negocio", "festival"]
+  },
+  {
+    "id": "antonio_bastos",
+    "name": "Antônio Bastos",
+    "description": "Prefeito da cidade",
+    "tags": ["politico", "rico"]
+  }
+]

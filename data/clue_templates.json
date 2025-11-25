@@ -1,0 +1,46 @@
+{
+  "ambiguous": [
+    "Pegadas foram encontradas perto da cena, mas pertencem tanto a {a} quanto a {b} e {c}.",
+    "Relatos de vozes alteradas mostram uma discussão envolvendo {a} e {b}, mas {c} também estava por perto.",
+    "Um registro de acesso eletrônico mostra que {a}, {b} e {c} passaram pelo local momentos antes do crime.",
+    "Um dispositivo quebrado foi encontrado; {a}, {b} e {c} são os únicos que poderiam tê-lo usado.",
+    "Notas rasgadas mencionam uma dívida entre {a} e {b}, com {c} como testemunha.",
+    "Alguém mexeu na configuração de segurança; {a}, {b} e {c} têm conhecimento para isso.",
+    "Uma ligação anônima veio do telefone de {a}, porém {b} e {c} também têm acesso ao aparelho.",
+    "Sinais de sabotagem sugerem que {a}, {b} ou {c} ajustaram o equipamento.",
+    "Uma sombra foi vista próximo à sala; {a}, {b} e {c} têm altura semelhante.",
+    "O alarme foi desativado usando um código conhecido apenas por {a}, {b} ou {c}.",
+    "Encontraram manchas de barro; {a}, {b} e {c} passaram pela área enlameada.",
+    "Os cães latiram para {a} e {b}, mas também reagiram a {c}.",
+    "Um documento com marca de café coincide com os hábitos de {a}, {b} e {c}.",
+    "A senha do computador foi alterada; {a}, {b} ou {c} sabiam a senha antiga.",
+    "O objeto desaparecido estava no caminho de {a}, {b} e {c}.",
+    "Câmeras captaram sombras; {a}, {b} e {c} usam roupas semelhantes.",
+    "Um plano rabiscado estava no lixo de {a}, mas {b} e {c} também usaram a sala.",
+    "Restos de alimentos mostram o prato favorito de {a}, {b} ou {c}.",
+    "O sensor de movimento registrou três passagens: {a}, {b} e {c}.",
+    "Um áudio gravado inclui risos que poderiam ser de {a}, {b}, ou {c}."
+  ],
+  "alibi": [
+    "{a} afirma estar em reunião com {b} no momento do crime.",
+    "{a} garante que estava se preparando com {b} antes do incidente.",
+    "{a} diz que recebeu uma ligação de {b} e não poderia estar na cena.",
+    "{a} e {b} contam que estavam juntos no refeitório quando tudo ocorreu.",
+    "{a} diz que viu {b} em outro local, usando isso como álibi.",
+    "{a} afirma que uma falha técnica prendeu {a} na sala de equipamentos.",
+    "{a} entregou documentos para {b} na hora do crime, segundo registros.",
+    "{a} e {b} estavam nos bastidores resolvendo um problema.",
+    "{a} garante que estava no telefone com {b} quando ouviu o alarme.",
+    "{a} lembra de ver {b} entrando em outro bloco exatamente na hora."
+  ],
+  "final": [
+    "A análise forense indica que somente {a} tinha acesso à combinação de substâncias usada no crime.",
+    "A sequência de eventos revela que apenas {a} permaneceu desacompanhado no intervalo crítico.",
+    "As habilidades de {a} com o método utilizado são únicas, provando sua autoria.",
+    "As digitais encontradas no painel de segurança pertencem exclusivamente a {a}.",
+    "A mensagem programada foi agendada na conta de {a}, apontando o culpado."
+  ],
+  "forbidden_words": [
+    "chapéu", "batom", "perfume", "luva", "joia", "garrafa", "ferramenta", "revólver"
+  ]
+}

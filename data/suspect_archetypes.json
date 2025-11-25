@@ -1,0 +1,346 @@
+[
+  {
+    "id": "ator_veterano",
+    "role": "Ator/atriz veterano(a)",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["palco", "bastidores", "maquiagem"],
+    "possible_motives": ["vinganca", "ciume", "ambicao"],
+    "secret_pool": ["roupas_envenenadas", "contrato_secreto"]
+  },
+  {
+    "id": "diretor",
+    "role": "Diretor(a)",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["palco", "escritorio", "contas"],
+    "possible_motives": ["poder", "fraude", "ambicao"],
+    "secret_pool": ["suborno", "romance_oculto"]
+  },
+  {
+    "id": "novato",
+    "role": "Novato(a) no elenco",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["palco", "camarim"],
+    "possible_motives": ["ambicao", "humilhacao", "vinganca"],
+    "secret_pool": ["plagiar_roteiro"]
+  },
+  {
+    "id": "cenografo",
+    "role": "Cenógrafo(a)",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["bastidores", "oficina"],
+    "possible_motives": ["protecao", "chantagem"],
+    "secret_pool": ["defeito_estrutura"]
+  },
+  {
+    "id": "costureira",
+    "role": "Costureira(o)",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["camarim", "oficina"],
+    "possible_motives": ["humilhacao", "ambicao"],
+    "secret_pool": ["roupa_troca"]
+  },
+  {
+    "id": "dublador",
+    "role": "Dublador(a)",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["estudio_audio"],
+    "possible_motives": ["ambicao", "disputa_profissional"],
+    "secret_pool": ["voz_comprometedora"]
+  },
+  {
+    "id": "empresario_teatro",
+    "role": "Empresário(a) do teatro",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["escritorio", "financeiro"],
+    "possible_motives": ["poder", "fraude"],
+    "secret_pool": ["lotes_vendas"]
+  },
+  {
+    "id": "tecnico_som",
+    "role": "Técnico(a) de som",
+    "allowed_scenarios": ["velho_teatro", "festival_musical"],
+    "access": ["sala_som", "palco"],
+    "possible_motives": ["vinganca", "humilhacao"],
+    "secret_pool": ["falha_cabo"]
+  },
+  {
+    "id": "maquiador",
+    "role": "Maquiador(a)",
+    "allowed_scenarios": ["velho_teatro"],
+    "access": ["camarim"],
+    "possible_motives": ["humilhacao", "disputa_profissional"],
+    "secret_pool": ["substancia_alergica"]
+  },
+  {
+    "id": "fazendeiro",
+    "role": "Fazendeiro(a)",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["campo", "casa"],
+    "possible_motives": ["heranca", "protecao", "vinganca"],
+    "secret_pool": ["titulo_falso"]
+  },
+  {
+    "id": "vaqueiro",
+    "role": "Vaqueiro(a)",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["pastos", "estabulo"],
+    "possible_motives": ["vinganca", "humilhacao"],
+    "secret_pool": ["roubo_gado"]
+  },
+  {
+    "id": "agronomo",
+    "role": "Agrônomo(a)",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["laboratorio", "campo"],
+    "possible_motives": ["fraude", "inveja"],
+    "secret_pool": ["experimento_secreto"]
+  },
+  {
+    "id": "vizinho",
+    "role": "Vizinho(a)",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["caminhos", "ribeirao"],
+    "possible_motives": ["inveja", "vinganca"],
+    "secret_pool": ["fogo_proposital"]
+  },
+  {
+    "id": "filho_fazendeiro",
+    "role": "Filho(a) do fazendeiro",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["casa", "campo"],
+    "possible_motives": ["heranca", "ambicao"],
+    "secret_pool": ["relacionamento_proibido"]
+  },
+  {
+    "id": "veterinario",
+    "role": "Veterinário(a)",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["estabulo", "enfermaria_animais"],
+    "possible_motives": ["protecao", "vinganca"],
+    "secret_pool": ["medicamento_alterado"]
+  },
+  {
+    "id": "capataz",
+    "role": "Capataz",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["campo", "barracao"],
+    "possible_motives": ["poder", "vinganca"],
+    "secret_pool": ["maus_tratos"]
+  },
+  {
+    "id": "cozinheira_rural",
+    "role": "Cozinheiro(a) rural",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["cozinha", "dispensa"],
+    "possible_motives": ["humilhacao", "ambicao"],
+    "secret_pool": ["veneno_comida"]
+  },
+  {
+    "id": "despejado",
+    "role": "Despejado(a)",
+    "allowed_scenarios": ["fazenda_rural"],
+    "access": ["rio", "cercanias"],
+    "possible_motives": ["vinganca", "ciume"],
+    "secret_pool": ["sabotagem_colheita"]
+  },
+  {
+    "id": "artista_principal",
+    "role": "Artista principal",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["palco", "camarim", "zona_vip"],
+    "possible_motives": ["ciume", "poder"],
+    "secret_pool": ["contrato_duvidoso"]
+  },
+  {
+    "id": "guitarrista",
+    "role": "Guitarrista",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["palco", "backstage"],
+    "possible_motives": ["ambicao", "humilhacao"],
+    "secret_pool": ["plagio_musica"]
+  },
+  {
+    "id": "produtor_festival",
+    "role": "Produtor(a) do festival",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["backstage", "administrativo"],
+    "possible_motives": ["poder", "fraude"],
+    "secret_pool": ["contrato_irregular"]
+  },
+  {
+    "id": "seguranca_festival",
+    "role": "Segurança do festival",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["portoes", "camarim"],
+    "possible_motives": ["vinganca", "chantagem"],
+    "secret_pool": ["corrupcao_seguranca"]
+  },
+  {
+    "id": "fa_obsessivo",
+    "role": "Fã obsessivo(a)",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["plateia", "area_vip"],
+    "possible_motives": ["ciume", "inveja"],
+    "secret_pool": ["objetos_fanaticos"]
+  },
+  {
+    "id": "reporter",
+    "role": "Repórter",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["media_area", "backstage"],
+    "possible_motives": ["ambicao", "chantagem"],
+    "secret_pool": ["informante"]
+  },
+  {
+    "id": "chef_food_truck",
+    "role": "Chef do food truck",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["cozinha_movel", "area_comida"],
+    "possible_motives": ["disputa_profissional", "vinganca"],
+    "secret_pool": ["ingrediente_contaminado"]
+  },
+  {
+    "id": "patrocinador",
+    "role": "Patrocinador(a)",
+    "allowed_scenarios": ["festival_musical"],
+    "access": ["vip", "negocios"],
+    "possible_motives": ["fraude", "poder"],
+    "secret_pool": ["suborno"]
+  },
+  {
+    "id": "cientista_senior",
+    "role": "Cientista senior",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["laboratorio", "sala_controle"],
+    "possible_motives": ["poder", "fraude"],
+    "secret_pool": ["experimento_proibido"]
+  },
+  {
+    "id": "assistente_laboratorio",
+    "role": "Assistente de laboratório",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["laboratorio", "estoque_quimicos"],
+    "possible_motives": ["ambicao", "humilhacao"],
+    "secret_pool": ["plano_sabotagem"]
+  },
+  {
+    "id": "diretor_laboratorio",
+    "role": "Diretor(a) do laboratório",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["sala_diretor", "fundos"],
+    "possible_motives": ["fraude", "poder"],
+    "secret_pool": ["escandalo_financeiro"]
+  },
+  {
+    "id": "empresario_investidor",
+    "role": "Empresário(a) investidor(a)",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["sala_reunioes", "administrativo"],
+    "possible_motives": ["fraude", "poder"],
+    "secret_pool": ["corte_financiamento"]
+  },
+  {
+    "id": "tecnico_de_manutencao",
+    "role": "Técnico(a) de manutenção",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["salas_servico", "geradores"],
+    "possible_motives": ["humilhacao", "inveja"],
+    "secret_pool": ["manutencao_irregular"]
+  },
+  {
+    "id": "estagiario",
+    "role": "Estagiário(a)",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["laboratorio", "copiadora"],
+    "possible_motives": ["ambicao", "humilhacao"],
+    "secret_pool": ["erros_ocultos"]
+  },
+  {
+    "id": "inspetor_governamental",
+    "role": "Inspetor(a) governamental",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["arquivo", "laboratorio"],
+    "possible_motives": ["chantagem", "poder"],
+    "secret_pool": ["suborno"]
+  },
+  {
+    "id": "concorrente_infiltrado",
+    "role": "Concorrente infiltrado",
+    "allowed_scenarios": ["laboratorio_pesquisa"],
+    "access": ["laboratorio", "servidor"],
+    "possible_motives": ["espionagem", "fraude"],
+    "secret_pool": ["robo_projeto"]
+  },
+  {
+    "id": "chef_renomado",
+    "role": "Chef renomado",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["cozinha", "cave"],
+    "possible_motives": ["ciume", "poder"],
+    "secret_pool": ["receita_secreta"]
+  },
+  {
+    "id": "somelier",
+    "role": "Sommelier",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["cave", "sala_jantar"],
+    "possible_motives": ["ambicao", "fraude"],
+    "secret_pool": ["troca_rotulo"]
+  },
+  {
+    "id": "influencer_gourmet",
+    "role": "Influencer gourmet",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["sala_jantar", "cozinha"],
+    "possible_motives": ["ambicao", "chantagem"],
+    "secret_pool": ["patrocinio_illegal"]
+  },
+  {
+    "id": "membro_secreto",
+    "role": "Membro secreto",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["sala_privada", "cave"],
+    "possible_motives": ["ideologia", "protecao"],
+    "secret_pool": ["juramento"]
+  },
+  {
+    "id": "empresario_alimenticio",
+    "role": "Empresário(a) alimentício(a)",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["negocios", "sala_jantar"],
+    "possible_motives": ["fraude", "poder"],
+    "secret_pool": ["cartel_ingredientes"]
+  },
+  {
+    "id": "critico_gastronomico",
+    "role": "Crítico(a) gastronômico(a)",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["sala_jantar", "cozinha"],
+    "possible_motives": ["chantagem", "fraude"],
+    "secret_pool": ["suborno_critico"]
+  },
+  {
+    "id": "aprendiz_cozinha",
+    "role": "Aprendiz de cozinha",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["cozinha", "despensa"],
+    "possible_motives": ["ambicao", "humilhacao"],
+    "secret_pool": ["ingrediente_errado"]
+  },
+  {
+    "id": "fornecedor_illegal",
+    "role": "Fornecedor(a) ilegal",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["entrada_servico", "mercado"],
+    "possible_motives": ["vinganca", "chantagem"],
+    "secret_pool": ["contrabando"]
+  },
+  {
+    "id": "gourmet_misterioso",
+    "role": "Gourmet misterioso",
+    "allowed_scenarios": ["club_de_gastronomia"],
+    "access": ["sala_privada"],
+    "possible_motives": ["espionagem", "inveja"],
+    "secret_pool": ["historia_oculta"]
+  }
+]

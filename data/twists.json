@@ -1,0 +1,82 @@
+[
+  {
+    "id": "apagao",
+    "name": "Apagão",
+    "description": "Um corte de energia repentino causa caos. O assassino planeja no escuro.",
+    "requires": {
+      "scenario_tags_any": ["indoor", "externo"]
+    }
+  },
+  {
+    "id": "hora_errada",
+    "name": "Hora errada",
+    "description": "Todos pensavam que o crime ocorreu em outro horário, confundindo a timeline.",
+    "requires": {
+      "scenario_tags_any": []
+    }
+  },
+  {
+    "id": "arma_trocada",
+    "name": "Arma trocada",
+    "description": "O objeto usado no crime não era o que todos imaginavam, invertendo suspeitas.",
+    "requires": {
+      "scenario_tags_any": []
+    }
+  },
+  {
+    "id": "testemunha_mentirosa",
+    "name": "Testemunha mentirosa",
+    "description": "Uma testemunha influente mente, desviando o foco.",
+    "requires": {
+      "scenario_tags_any": []
+    }
+  },
+  {
+    "id": "identidade_falsa",
+    "name": "Identidade falsa",
+    "description": "Alguém não é quem diz ser, mudando a compreensão do caso.",
+    "requires": {
+      "scenario_tags_any": ["luxo", "festival", "entretenimento"]
+    }
+  },
+  {
+    "id": "incendio_controlado",
+    "name": "Incêndio controlado",
+    "description": "Um fogo propositalmente controlado distraiu todos enquanto o crime acontecia.",
+    "requires": {
+      "scenario_tags_any": ["culinaria", "indoor"]
+    }
+  },
+  {
+    "id": "mensagem_programada",
+    "name": "Mensagem programada",
+    "description": "Uma mensagem ou sinal programado é disparado para criar álibi.",
+    "requires": {
+      "scenario_tags_any": ["cientifico", "entretenimento", "festival"]
+    }
+  },
+  {
+    "id": "fuga_oculta",
+    "name": "Fuga oculta",
+    "description": "O assassino planejou uma rota de fuga oculta após o crime.",
+    "requires": {
+      "scenario_tags_any": ["fazenda", "teatro", "culinaria", "festival", "laboratorio"]
+    }
+  },
+  {
+    "id": "chamada_interceptada",
+    "name": "Chamada interceptada",
+    "description": "Uma comunicação interceptada revela algo inesperado.",
+    "requires": {
+      "scenario_tags_any": ["cientifico", "festival"]
+    }
+  },
+  {
+    "id": "doc_falso",
+    "name": "Documento falso",
+    "description": "Documentos falsificados confundem o motivo real.",
+    "requires": {
+      "scenario_tags_any": ["negocio", "cientifico", "entretenimento"]
+    }
+  }
+]

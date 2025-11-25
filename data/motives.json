@@ -1,0 +1,122 @@
+[
+  {
+    "id": "heranca",
+    "name": "Herança",
+    "description": "Desejo de obter ou proteger uma herança",
+    "requires": {
+      "victim_tags_any": ["rico", "familia"]
+    }
+  },
+  {
+    "id": "vinganca",
+    "name": "Vingança",
+    "description": "Acerto de contas por humilhação ou dano passado",
+    "requires": {
+      "victim_tags_any": []
+    }
+  },
+  {
+    "id": "ciume",
+    "name": "Ciúme",
+    "description": "Ciúme romântico ou profissional",
+    "requires": {
+      "victim_tags_any": ["artista", "cientista", "chef", "gastronomia", "famoso"]
+    }
+  },
+  {
+    "id": "silenciar_segredo",
+    "name": "Silenciar segredo",
+    "description": "Eliminação para esconder informações comprometedoras",
+    "requires": {
+      "victim_tags_any": ["cientista", "negocio", "politico"]
+    }
+  },
+  {
+    "id": "poder",
+    "name": "Poder",
+    "description": "Ambição pelo controle e influência",
+    "requires": {
+      "victim_tags_any": ["rico", "negocio", "politico"]
+    }
+  },
+  {
+    "id": "chantagem",
+    "name": "Chantagem",
+    "description": "Motivação por extorsão ou ameaça",
+    "requires": {
+      "victim_tags_any": ["rico", "famoso", "negocio"]
+    }
+  },
+  {
+    "id": "ambicao",
+    "name": "Ambição",
+    "description": "Desejo de ascender profissionalmente ou socialmente",
+    "requires": {
+      "victim_tags_any": []
+    }
+  },
+  {
+    "id": "fraude",
+    "name": "Fraude",
+    "description": "Envolvimento em esquema fraudulento ou financeiro",
+    "requires": {
+      "victim_tags_any": ["negocio", "cientista", "rico"]
+    }
+  },
+  {
+    "id": "protecao",
+    "name": "Proteção",
+    "description": "Proteger alguém ou algo do alvo",
+    "requires": {
+      "victim_tags_any": ["familia", "animais"]
+    }
+  },
+  {
+    "id": "inveja",
+    "name": "Inveja",
+    "description": "Desejo de ter o que a vítima possui",
+    "requires": {
+      "victim_tags_any": ["famoso", "rico"]
+    }
+  },
+  {
+    "id": "ideologia",
+    "name": "Ideologia",
+    "description": "Diferenças filosóficas ou políticas",
+    "requires": {
+      "victim_tags_any": ["politico", "cientista"]
+    }
+  },
+  {
+    "id": "disputa_profissional",
+    "name": "Disputa profissional",
+    "description": "Competição ou rivalidade no ambiente de trabalho",
+    "requires": {
+      "victim_tags_any": ["cientista", "artista", "chef", "gastronomia"]
+    }
+  },
+  {
+    "id": "paixao_nao_correspondida",
+    "name": "Paixão não correspondida",
+    "description": "Amor não correspondido que leva a ações extremas",
+    "requires": {
+      "victim_tags_any": ["famoso", "artista", "chef"]
+    }
+  },
+  {
+    "id": "humilhacao",
+    "name": "Humilhação",
+    "description": "Retaliação por ofensa ou humilhação sofrida",
+    "requires": {
+      "victim_tags_any": []
+    }
+  },
+  {
+    "id": "espionagem",
+    "name": "Espionagem",
+    "description": "Interesse em obter segredos industriais ou científicos",
+    "requires": {
+      "victim_tags_any": ["cientista", "negocio"]
+    }
+  }
+]

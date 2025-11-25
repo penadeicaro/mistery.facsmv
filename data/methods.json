@@ -1,0 +1,154 @@
+[
+  {
+    "id": "veneno",
+    "name": "Envenenamento",
+    "requires": {
+      "scenario_tags_any": ["indoor", "culinaria", "luxo", "cientifico"],
+      "killer_access_any": ["cozinha", "dispensa", "cave", "sala_jantar", "palco", "laboratorio"]
+    }
+  },
+  {
+    "id": "faca",
+    "name": "Ataque com faca",
+    "requires": {
+      "scenario_tags_any": ["indoor", "culinaria", "rural", "entretenimento"],
+      "killer_access_any": ["cozinha", "campo", "palco", "cave", "despensa"]
+    }
+  },
+  {
+    "id": "queda",
+    "name": "Queda mortal",
+    "requires": {
+      "scenario_tags_any": ["indoor", "velho", "externo", "cientifico"],
+      "killer_access_any": ["bastidores", "oficina", "campo", "palco", "estruturas"]
+    }
+  },
+  {
+    "id": "eletricidade",
+    "name": "Eletrocussão ou sabotagem elétrica",
+    "requires": {
+      "scenario_tags_any": ["externo", "indoor"],
+      "killer_access_any": ["sala_som", "geradores", "manutencao", "oficina", "salas_servico"]
+    }
+  },
+  {
+    "id": "overdose_droga",
+    "name": "Overdose de substância",
+    "requires": {
+      "scenario_tags_any": ["festival", "externo", "multidao"],
+      "killer_access_any": ["cozinha_movel", "area_comida", "estoque_quimicos", "camarim"]
+    }
+  },
+  {
+    "id": "contaminacao",
+    "name": "Contaminação de experimento",
+    "requires": {
+      "scenario_tags_any": ["cientifico"],
+      "killer_access_any": ["laboratorio", "estoque_quimicos"]
+    }
+  },
+  {
+    "id": "explosao_quimica",
+    "name": "Explosão química",
+    "requires": {
+      "scenario_tags_any": ["cientifico"],
+      "killer_access_any": ["laboratorio", "geradores"]
+    }
+  },
+  {
+    "id": "envenenamento_gas",
+    "name": "Envenenamento por gás",
+    "requires": {
+      "scenario_tags_any": ["cientifico", "indoor"],
+      "killer_access_any": ["laboratorio", "geradores", "salas_servico"]
+    }
+  },
+  {
+    "id": "cenario_truque",
+    "name": "Truque de cenário", 
+    "requires": {
+      "scenario_tags_any": ["velho", "entretenimento"],
+      "killer_access_any": ["bastidores", "palco", "oficina"]
+    }
+  },
+  {
+    "id": "espingarda",
+    "name": "Tiro de espingarda",
+    "requires": {
+      "scenario_tags_any": ["rural"],
+      "killer_access_any": ["pastos", "estabulo", "campo"]
+    }
+  },
+  {
+    "id": "afogamento_lago",
+    "name": "Afogamento em lago ou rio",
+    "requires": {
+      "scenario_tags_any": ["campo", "externo", "rural"],
+      "killer_access_any": ["rio", "lago", "cercanias", "mar"]
+    }
+  },
+  {
+    "id": "mordida_animais",
+    "name": "Ataque de animais",
+    "requires": {
+      "scenario_tags_any": ["rural", "campo"],
+      "killer_access_any": ["estabulo", "pastos", "estabulo"]
+    }
+  },
+  {
+    "id": "incendio_cozinha",
+    "name": "Incêndio na cozinha",
+    "requires": {
+      "scenario_tags_any": ["culinaria", "luxo"],
+      "killer_access_any": ["cozinha", "cave", "dispensa"]
+    }
+  },
+  {
+    "id": "alergia_induzida",
+    "name": "Alergia induzida",
+    "requires": {
+      "scenario_tags_any": ["culinaria"],
+      "killer_access_any": ["cozinha", "sala_jantar"]
+    }
+  },
+  {
+    "id": "estrutura_colapso",
+    "name": "Colapso de estrutura",
+    "requires": {
+      "scenario_tags_any": ["externo", "festival", "indoor"],
+      "killer_access_any": ["backstage", "estruturas", "manutencao"]
+    }
+  },
+  {
+    "id": "acidente_maquina",
+    "name": "Acidente em máquina",
+    "requires": {
+      "scenario_tags_any": ["cientifico"],
+      "killer_access_any": ["laboratorio", "maquinas"]
+    }
+  },
+  {
+    "id": "veneno_gourmet",
+    "name": "Envenenamento gourmet",
+    "requires": {
+      "scenario_tags_any": ["culinaria", "luxo"],
+      "killer_access_any": ["cozinha", "cave", "sala_jantar"]
+    }
+  },
+  {
+    "id": "faca_chef",
+    "name": "Faca de chef",
+    "requires": {
+      "scenario_tags_any": ["culinaria", "luxo"],
+      "killer_access_any": ["cozinha", "despensa", "sala_jantar"]
+    }
+  },
+  {
+    "id": "facada_no_escuro",
+    "name": "Facada no escuro",
+    "requires": {
+      "scenario_tags_any": ["festival", "externo"],
+      "killer_access_any": ["palco", "backstage", "zona_vip"]
+    }
+  }
+]

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gerador Coerente de Mistérios</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <h1>Gerador Coerente de Mistérios</h1>
+      <p>Casos 100% plausíveis por construção, sem props específicos.</p>
+      <div class="controls">
+        <button id="btnNew" class="btn btn--primary">Gerar novo caso</button>
+        <button id="btnReveal" class="btn">Revelar solução</button>
+        <button id="btnExport" class="btn btn--ghost">Exportar texto</button>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="caseRoot" class="case"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Modo escuro permanente • Feito para GitHub Pages</p>
+  </footer>
+</body>
+</html>
